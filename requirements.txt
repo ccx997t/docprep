@@ -1,0 +1,28 @@
+# AI文档预处理项目依赖包
+
+
+# PDF处理
+pymupdf>=1.24.8
+pdfplumber>=0.11.0
+pdf2docx>=0.5.8
+
+# 文档处理
+python-docx>=1.1.0
+beautifulsoup4>=4.12.3
+
+# OCR和图像处理
+paddleocr>=2.7.0.5
+paddlepaddle>=2.6.0
+opencv-python>=4.9.0.80
+Pillow>=10.2.0
+numpy>=2.0.0
+
+# 配置和工具
+configparser>=6.0.1
+
+# 其他工具
+lxml>=5.2.0
+typing-extensions>=4.11.0
+
+# 开发工具（可选）
+pandas>=2.2.2  # 用于表格检查功能
